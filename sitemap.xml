@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/</loc></url>
+  <url><loc>https://example.com/chambres.html</loc></url>
+  <url><loc>https://example.com/chambre-paon.html</loc></url>
+  <url><loc>https://example.com/chambre-oceane.html</loc></url>
+  <url><loc>https://example.com/tarifs.html</loc></url>
+  <url><loc>https://example.com/reservation.html</loc></url>
+  <url><loc>https://example.com/acces-contact.html</loc></url>
+  <url><loc>https://example.com/a-propos.html</loc></url>
+  <url><loc>https://example.com/mentions-legales.html</loc></url>
+  <url><loc>https://example.com/politique-confidentialite.html</loc></url>
+  <url><loc>https://example.com/cgv.html</loc></url>
+</urlset>
